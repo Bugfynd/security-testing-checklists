@@ -12,4 +12,4 @@ The checklists our team uses on every engagement. Free to use for learning and f
 
 ---
 
-Need a professional test? ✉️ contact@bugfynd.com · 📞 +91-8142075404
+Need a professional test? ✉️ contact@bugfynd.com · 📞 India +91-81420 75404 · Canada +1-647-558-5080
